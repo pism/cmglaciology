@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PEP 440](https://www.python.org/dev/peps/pep-0440/)
 and uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0]
+
+### Added
+- `qgis/cmglaciology.xml`, a QGIS style file with every colormap as a gradient color ramp, to import with *Settings → Style Manager → Import/Export → Import Item(s)*. See *Using the colormaps in QGIS* in the README.
+- `scripts/qgis2style.py` makes `qgis/cmglaciology.xml` from the QGIS color map exports in `qgis/`. It has to be run again when a colormap is added or changed; a test checks that the style file is up to date.
+
 ## [0.2.0]
 
 ### Added

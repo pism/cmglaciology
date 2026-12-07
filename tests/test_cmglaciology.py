@@ -58,6 +58,16 @@ def test_matches_qgis_source():
         np.testing.assert_allclose(cmap.colors, qgis2rgb(path), atol=1e-6)
 
 
+def test_qgis_style_is_up_to_date():
+    # qgis/cmglaciology.xml must be regenerated when a colormap is added or changed
+    from qgis2style import default_output, qgis2style, qgis_dir
+
+    expected = qgis2style(sorted(qgis_dir.glob("*.txt")))
+    assert (
+        default_output.read_text(encoding="utf-8") == expected
+    ), "qgis/cmglaciology.xml is out of date, run: python scripts/qgis2style.py"
+
+
 def test_show_cmaps():
     fig = cm.show_cmaps()
     # One row per colormap, without its reversed version

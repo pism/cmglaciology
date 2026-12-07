@@ -1,0 +1,76 @@
+<!DOCTYPE qgis_style>
+<qgis_style version="2">
+  <symbols />
+  <colorramps>
+    <colorramp type="gradient" name="akbathtopo" tags="cmglaciology" favorite="0">
+      <Option type="Map">
+        <Option type="QString" name="color1" value="35,105,140,255" />
+        <Option type="QString" name="color2" value="191,191,191,255" />
+        <Option type="QString" name="discrete" value="0" />
+        <Option type="QString" name="rampType" value="gradient" />
+        <Option type="QString" name="stops" value="0.36363636;201,221,231,255:0.36381818;230,230,230,255:0.59090909;153,153,153,255:0.72727273;211,158,127,255:0.81818182;89,36,40,255:0.90909091;234,215,94,255" />
+      </Option>
+      <prop k="color1" v="35,105,140,255" />
+      <prop k="color2" v="191,191,191,255" />
+      <prop k="discrete" v="0" />
+      <prop k="rampType" v="gradient" />
+      <prop k="stops" v="0.36363636;201,221,231,255:0.36381818;230,230,230,255:0.59090909;153,153,153,255:0.72727273;211,158,127,255:0.81818182;89,36,40,255:0.90909091;234,215,94,255" />
+    </colorramp>
+    <colorramp type="gradient" name="aktopo" tags="cmglaciology" favorite="0">
+      <Option type="Map">
+        <Option type="QString" name="color1" value="201,221,231,255" />
+        <Option type="QString" name="color2" value="191,191,191,255" />
+        <Option type="QString" name="discrete" value="0" />
+        <Option type="QString" name="rampType" value="gradient" />
+        <Option type="QString" name="stops" value="0.00028571429;230,230,230,255:0.35714286;153,153,153,255:0.57142857;211,158,127,255:0.71428571;89,36,40,255:0.85714286;234,215,94,255" />
+      </Option>
+      <prop k="color1" v="201,221,231,255" />
+      <prop k="color2" v="191,191,191,255" />
+      <prop k="discrete" v="0" />
+      <prop k="rampType" v="gradient" />
+      <prop k="stops" v="0.00028571429;230,230,230,255:0.35714286;153,153,153,255:0.57142857;211,158,127,255:0.71428571;89,36,40,255:0.85714286;234,215,94,255" />
+    </colorramp>
+    <colorramp type="gradient" name="grisbathtopo" tags="cmglaciology" favorite="0">
+      <Option type="Map">
+        <Option type="QString" name="color1" value="107,174,214,255" />
+        <Option type="QString" name="color2" value="218,218,218,255" />
+        <Option type="QString" name="discrete" value="0" />
+        <Option type="QString" name="rampType" value="gradient" />
+        <Option type="QString" name="stops" value="0.2;189,215,231,255:0.2004;228,230,199,255:0.8;184,144,91,255" />
+      </Option>
+      <prop k="color1" v="107,174,214,255" />
+      <prop k="color2" v="218,218,218,255" />
+      <prop k="discrete" v="0" />
+      <prop k="rampType" v="gradient" />
+      <prop k="stops" v="0.2;189,215,231,255:0.2004;228,230,199,255:0.8;184,144,91,255" />
+    </colorramp>
+    <colorramp type="gradient" name="gristopo" tags="cmglaciology" favorite="0">
+      <Option type="Map">
+        <Option type="QString" name="color1" value="189,215,231,255" />
+        <Option type="QString" name="color2" value="218,218,218,255" />
+        <Option type="QString" name="discrete" value="0" />
+        <Option type="QString" name="rampType" value="gradient" />
+        <Option type="QString" name="stops" value="0.0005;228,230,199,255:0.75;184,144,91,255" />
+      </Option>
+      <prop k="color1" v="189,215,231,255" />
+      <prop k="color2" v="218,218,218,255" />
+      <prop k="discrete" v="0" />
+      <prop k="rampType" v="gradient" />
+      <prop k="stops" v="0.0005;228,230,199,255:0.75;184,144,91,255" />
+    </colorramp>
+    <colorramp type="gradient" name="speed" tags="cmglaciology" favorite="0">
+      <Option type="Map">
+        <Option type="QString" name="color1" value="204,218,255,255" />
+        <Option type="QString" name="color2" value="220,38,127,255" />
+        <Option type="QString" name="discrete" value="0" />
+        <Option type="QString" name="rampType" value="gradient" />
+        <Option type="QString" name="stops" value="0.027027027;120,94,240,255:0.12162162;255,176,0,255:0.32432432;254,97,0,255" />
+      </Option>
+      <prop k="color1" v="204,218,255,255" />
+      <prop k="color2" v="220,38,127,255" />
+      <prop k="discrete" v="0" />
+      <prop k="rampType" v="gradient" />
+      <prop k="stops" v="0.027027027;120,94,240,255:0.12162162;255,176,0,255:0.32432432;254,97,0,255" />
+    </colorramp>
+  </colorramps>
+</qgis_style>
