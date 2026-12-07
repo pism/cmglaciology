@@ -125,6 +125,31 @@ is linear between the first and last value):
 To reproduce the QGIS rendering, use `vmin`/`vmax` equal to the first and last
 stop. The topographic maps have a sharp break at sea level (0–1 m).
 
+## Using the colormaps in QGIS
+
+All colormaps are also available as QGIS color ramps, in the style file
+[`qgis/cmglaciology.xml`](https://github.com/pism/cmglaciology/blob/main/qgis/cmglaciology.xml).
+To add them to QGIS:
+
+1. Download `cmglaciology.xml` (on the GitHub page, use *Download raw file*).
+2. In QGIS, open *Settings → Style Manager → Import/Export → Import Item(s)*
+   and select `cmglaciology.xml`.
+3. Select the ramps to import (all of them by default) and click *Import*.
+
+The ramps have the same names as in Matplotlib (`speed`, `akbathtopo`, ...)
+and carry the tag `cmglaciology`. Their color stops sit at the same data
+values as the QGIS originals, so set the layer's min/max to the first and last
+stop listed above.
+
+The style file is made from the files in `qgis/` by:
+
+```sh
+python scripts/qgis2style.py
+```
+
+**Run it again whenever a colormap is added or changed**, so the style file
+stays in step with `qgis/`; the tests fail otherwise.
+
 ## Adding a colormap
 
 1. Export the color ramp from QGIS (*Layer Properties → Symbology → Save color
@@ -132,7 +157,10 @@ stop. The topographic maps have a sharp break at sea level (0–1 m).
 2. Run `python scripts/qgis2txt.py` to regenerate the 256-level RGB tables in
    `cmglaciology/cmaps/`.
 3. Add the name to one of the groups at the top of `cmglaciology/cm.py`.
-4. Run `python cm.py` from the `cmglaciology/` directory to
+4. Run `python scripts/qgis2style.py` to regenerate the QGIS style file
+   `qgis/cmglaciology.xml`, so the new colormap can also be imported into QGIS
+   (see [Using the colormaps in QGIS](#using-the-colormaps-in-qgis)).
+5. Run `python cm.py` from the `cmglaciology/` directory to
    refresh `colormaps.png`, `python scripts/show_cvd.py` to refresh
    `colormaps_cvd.png`, and `pytest` to check everything.
 
